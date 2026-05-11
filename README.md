@@ -39,4 +39,4 @@ See [documentation](https://ekkinox.github.io/yai/getting-started/#configuration
 
 ## Thanks
 
-Thanks to [@K-arch27](https://github.com/K-arch27) for the `Yai` name suggestion.
+Thanks to [@smartxorn](https://github.com/smartxorn) for the `Yai` name suggestion.
